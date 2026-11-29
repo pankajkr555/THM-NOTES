@@ -89,4 +89,4 @@ These are the combinations pentesters use in actual engagements.
 *Explained: Target blocks Ping (-Pn), but we scan specific ports anyway with stealth and speed.*
 
 ---
-*Cheat sheet created by [Your Name] - Keep Hacking!*
+*Cheat sheet created by [PANKAJ KUMAR] - Keep Hacking!*
